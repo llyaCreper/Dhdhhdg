@@ -206,10 +206,3 @@ def worker(chat_id, count):
                 bot.send_message(chat_id, f"❌ {username} — {info}")
         except Exception as e:
             bot.send_message(chat_id, f"❌ {username} — {e}")
-export BOT_TOKEN="..."
-export ADMIN_ID="8934512194"
-export CAPGURU_KEY="..."          # если капча через сервис
-export PROXY="http://user:pass@host:port"   # опционально
-export HEADLESS=0                 # 0 — если хочешь видеть браузер
-export MANUAL_CAPTCHA=0           # 1 — ручное решение капчи
-python bot.py
